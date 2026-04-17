@@ -146,10 +146,14 @@ const Page = () => {
                 />
               </div>
             </address>
-            {success && (
-              <div className="text-green-600 font-semibold">{success}</div>
-            )}
-            {error && <div className="text-red-600 font-semibold">{error}</div>}
+            <div className="h-6 mt-2">
+              {success && (
+                <div className="text-green-600 font-semibold">{success}</div>
+              )}
+              {error && (
+                <div className="text-red-600 font-semibold">{error}</div>
+              )}
+            </div>
             <button
               type="submit"
               className="text-white bg-red-600 active:scale-95 hover:bg-red-700 hover:scale-105 transition-all duration-300 px-4 py-2 rounded-xl disabled:opacity-60"

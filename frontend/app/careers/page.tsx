@@ -1,9 +1,7 @@
 "use client";
 import React, { useState, useRef } from "react";
 import AnimateOnScroll from "../../components/AnimateOnScroll";
-import { CheckCircle2 } from 'lucide-react';
-
-
+import { CheckCircle2 } from "lucide-react";
 
 const JobApp = [
   {
@@ -30,18 +28,20 @@ const JobApp = [
     title: "Currently Working At",
     name: "current_employer",
     example: "XYZ Construction",
-  }
+  },
 ];
 
 const Page = () => {
   const [message, setMessage] = useState("");
-  const [error, setError] = useState("");
+  const [error, setError] = useState(" ");
+  const [loading, setLoading] = useState(false);
   const formRef = useRef<HTMLFormElement>(null);
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setMessage("");
     setError("");
+    setLoading(true);
     const form = e.currentTarget;
     const formData = new FormData(form);
     try {
@@ -60,6 +60,8 @@ const Page = () => {
       }
     } catch (err) {
       setError("Failed to send application");
+    } finally {
+      setLoading(false);
     }
   };
 
@@ -226,22 +228,25 @@ const Page = () => {
                 />
               </div>
             </div>
+            <div className="h-6 mt-2">
+              {message && (
+                <div className="text-green-600 font-semibold text-center">
+                  {message}
+                </div>
+              )}
+              {error && (
+                <div className="text-red-600 font-semibold text-center">
+                  {error}
+                </div>
+              )}
+            </div>
             <button
               type="submit"
-              className="text-white w-full bg-red-600 active:scale-95 hover:bg-red-700 hover:scale-105 transition-all duration-300 px-4 py-2 rounded-xl"
+              disabled={loading}
+              className="text-white w-full bg-red-600 active:scale-95 hover:bg-red-700 hover:scale-105 transition-all duration-300 px-4 py-2 rounded-xl disabled:opacity-70 disabled:cursor-not-allowed disabled:scale-100"
             >
-              Submit Your Application
+              {loading ? "Sending" : "Submit Your Application"}
             </button>
-            {message && (
-              <div className="text-green-600 font-semibold text-center mt-2">
-                {message}
-              </div>
-            )}
-            {error && (
-              <div className="text-red-600 font-semibold text-center mt-2">
-                {error}
-              </div>
-            )}
           </form>
         </AnimateOnScroll>
       </section>
