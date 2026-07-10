@@ -26,6 +26,8 @@ body {
 }
 html, body {
   overflow-x: hidden;
+   scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge */
 }
 @keyframes clients-marquee {
   from {
@@ -38,4 +40,8 @@ html, body {
 
 .animate-clients-marquee {
   animation: clients-marquee 40s linear infinite;
+}
+
+html::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, newer Edge */
 }
