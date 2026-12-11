@@ -165,7 +165,7 @@ const page = () => {
           <Link
             href="/contact-us"
             className="inline-block bg-red-600 text-white mt-5 px-8 py-3 text-lg rounded-xl shadow-xl
-        hover:scale-115 hover:shadow-3xl hover:bg-red-700 transition-all active:scale-95 duration-300"
+        hover:scale-104 hover:shadow-3xl hover:bg-red-700 transition-all active:scale-97 duration-300"
           >
             Get in Touch
           </Link>

@@ -7,27 +7,27 @@ const JobApp = [
   {
     title: "Full Name",
     name: "fullname",
-    example: "Dev Talpada",
+    example: "John Doe",
   },
   {
     title: "Email Address",
     name: "email",
-    example: "example@gmail.com",
+    example: "you@example.com",
   },
   {
     title: "Mobile No.",
     name: "mobile",
-    example: "+912323232323",
+    example: "+91 98765 43210",
   },
   {
     title: "Total Years of Experience",
     name: "total_experience",
-    example: "10",
+    example: "5",
   },
   {
     title: "Currently Working At",
     name: "current_employer",
-    example: "XYZ Construction",
+    example: "ABC Constructions",
   },
 ];
 
@@ -175,8 +175,10 @@ const Page = () => {
                   id={item.name}
                   name={item.name}
                   placeholder={item.example}
-                  className="border text-gray-900 focus:border-2 border-black rounded-md px-4 py-2
-                             focus:border-red-700 focus:outline-none
+                  className="border text-gray-900 border-gray-400 rounded-md px-4 py-2 bg-gray-100
+                             ring-0 ring-inset ring-red-700
+         focus:ring-1 focus:border-red-700
+         outline-none
                              transition-colors duration-300"
                   required
                 />
@@ -189,8 +191,10 @@ const Page = () => {
                 </label>
                 <select
                   name="position"
-                  className="border border-black text-gray-900 rounded-md px-6 py-2
-                             focus:border-red-700 transition-colors duration-300"
+                  className="border border-gray-400 text-gray-900 rounded-md px-6 py-2
+                            ring-0 ring-inset ring-red-700 bg-gray-100
+         focus:ring-1 focus:border-red-700
+         outline-none transition-colors duration-300"
                   required
                 >
                   <option value="Senior Engineer">Senior Engineer</option>
@@ -218,11 +222,14 @@ const Page = () => {
                   type="file"
                   name="resume"
                   accept=".pdf,.doc,.docx"
-                  className="w-full border border-black rounded-md px-4 py-2
+                  className="w-full border border-gray-400 rounded-md px-4 py-2
+                              bg-gray-100
                              focus:border-red-700 focus:outline-none
                              file:mr-3 file:py-2 file:px-4
                              file:border-0 file:rounded-md
                              file:bg-red-700 file:text-white
+                             ring-0 ring-inset ring-red-700
+         focus:ring1
                              hover:file:bg-red-800"
                   required
                 />
@@ -243,7 +250,7 @@ const Page = () => {
             <button
               type="submit"
               disabled={loading}
-              className="text-white w-full bg-red-600 active:scale-95 hover:bg-red-700 hover:scale-105 transition-all duration-300 px-4 py-2 rounded-xl disabled:opacity-70 disabled:cursor-not-allowed disabled:scale-100"
+              className="text-white w-full bg-red-600 active:scale-98 hover:bg-red-700 hover:scale-102 transition-all duration-300 px-4 py-2 rounded-xl disabled:opacity-70 disabled:cursor-not-allowed disabled:scale-100"
             >
               {loading ? "Sending" : "Submit Your Application"}
             </button>

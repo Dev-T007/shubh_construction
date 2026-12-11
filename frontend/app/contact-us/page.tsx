@@ -102,8 +102,10 @@ const Page = () => {
                   suppressHydrationWarning
                   type="text"
                   name="name"
-                  placeholder="Enter your Full Name"
-                  className="border focus:border-2 text-gray-900 border-black rounded-md px-4 py-2 focus:border-red-700 focus:outline-none transition-colors duration-300"
+                  placeholder="John Doe"
+                  className="border  text-gray-900 border-gray-400 rounded-md px-4 py-2 focus:border-red-700 ring-0 ring-inset ring-red-700 bg-gray-100
+         focus:ring-1
+         outline-none transition-colors duration-300"
                   required
                 />
               </div>
@@ -115,8 +117,10 @@ const Page = () => {
                 <input
                   type="email"
                   name="email"
-                  placeholder="your.email@gmail.com"
-                  className="border focus:border-2 text-gray-900 border-black rounded-md px-4 py-2 focus:border-red-700 focus:outline-none transition-colors duration-300"
+                  placeholder="you@example.com"
+                  className="border  text-gray-900 border-gray-400 rounded-md px-4 py-2 focus:border-red-700 ring-0 ring-inset ring-red-700 bg-gray-100
+         focus:ring-1
+         outline-none transition-colors duration-300"
                   required
                 />
               </div>
@@ -128,8 +132,11 @@ const Page = () => {
                 <input
                   type="text"
                   name="phone"
-                  placeholder="+91 12345 67890"
-                  className="border focus:border-2 text-gray-900 border-black rounded-md px-4 py-2 focus:border-red-700 focus:outline-none transition-colors duration-300"
+                  placeholder="+91 98765 43210"
+                  className="border  text-gray-900 border-gray-400 rounded-md px-4 py-2 focus:border-red-700 ring-0 ring-inset ring-red-700 bg-gray-100
+         focus:ring-1
+         outline-none transition-colors duration-300"
+                  required
                 />
               </div>
               {/* Your Message */}
@@ -140,7 +147,9 @@ const Page = () => {
                 <textarea
                   name="message"
                   placeholder="Your Message....."
-                  className="border focus:border-2 text-gray-900 border-black rounded-md px-4 py-2 focus:border-red-700 focus:outline-none transition-colors duration-300 resize-none"
+                  className="border  text-gray-900 border-gray-400 rounded-md px-4 py-2 focus:border-red-700 ring-0 ring-inset ring-red-700 bg-gray-100
+         focus:ring-1
+         outline-none transition-colors duration-300 resize-none"
                   rows={6}
                   required
                 />
@@ -156,7 +165,7 @@ const Page = () => {
             </div>
             <button
               type="submit"
-              className="text-white bg-red-600 active:scale-95 hover:bg-red-700 hover:scale-105 transition-all duration-300 px-4 py-2 rounded-xl disabled:opacity-60"
+              className="text-white bg-red-600 active:scale-98 hover:bg-red-700 hover:scale-102 transition-all duration-300 px-4 py-2 rounded-xl disabled:opacity-60"
               disabled={loading}
             >
               {loading ? "Sending..." : "Send Message"}

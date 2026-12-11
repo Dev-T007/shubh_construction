@@ -95,7 +95,7 @@ export default function Navbar() {
                 href="/contact-us"
                 rel="nofollow"
                 onClick={handleGetQuoteClick}
-                className="inline-block bg-red-600 hover:bg-red-700 shadow-black font-sans whitespace-nowrap text-white px-4 py-2 rounded-md font-medium hover:scale-110 active:scale-95 transition-all duration-300"
+                className="inline-block bg-red-600 hover:bg-red-700 shadow-black font-sans whitespace-nowrap text-white px-4 py-2 rounded-md font-medium hover:scale-104 active:scale-97 transition-all duration-300"
               >
                 Get Quote
               </Link>
@@ -134,7 +134,7 @@ export default function Navbar() {
                     setIsOpen(false);
                   }}
                   rel="nofollow"
-                  className="bg-red-600 hover:scale-105 hover:bg-red-700 w-full px-4 py-2 rounded-md font-medium text-center transition-all active:scale-95 duration-300"
+                  className="bg-red-600 hover:scale-104 hover:bg-red-700 w-full px-4 py-2 rounded-md font-medium text-center transition-all active:scale-97 duration-300"
                 >
                   Get Quote
                 </Link>

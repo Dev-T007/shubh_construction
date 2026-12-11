@@ -218,7 +218,7 @@ const page = () => {
             </p>
             <Link
               href="/contact-us"
-              className="inline-block mt-8 rounded-2xl bg-red-700 hover:bg-red-800 text-white font-bold py-4 px-8 transition-all duration-300 active:scale-95 hover:scale-115"
+              className="inline-block mt-8 rounded-2xl bg-red-700 hover:bg-red-800 text-white font-bold py-4 px-8 transition-all duration-300 active:scale-98 hover:scale-104"
             >
               Get a Quote
             </Link>

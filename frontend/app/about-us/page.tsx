@@ -140,7 +140,7 @@ const Page = () => {
             </div>
           </AnimateOnScroll>
           <AnimateOnScroll direction="right" delay={0.2}>
-            <div className="relative h-80 md:h-96 rounded-lg overflow-hidden shadow-lg transition-transform duration-300 hover:scale-105">
+            <div className="relative h-80 md:h-96 rounded-lg overflow-hidden shadow-lg transition-transform duration-300 hover:scale-103">
               <Image
                 src="/projects_photo/Abbott Canola Work.png"
                 alt="Industrial construction project completed by Shubh Construction"

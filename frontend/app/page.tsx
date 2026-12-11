@@ -215,7 +215,7 @@ const page = () => {
           </div>
         </AnimateOnScroll>
         <AnimateOnScroll direction="left" delay={0.4}>
-          <div className="rounded-2xl overflow-hidden shadow-xl hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div className="rounded-2xl overflow-hidden shadow-xl hover:scale-102 hover:shadow-2xl transition-all duration-300">
             <Image
               src="/staff.jpeg"
               alt="Construction team of Shubh Construction working on a project site in Gujarat"
