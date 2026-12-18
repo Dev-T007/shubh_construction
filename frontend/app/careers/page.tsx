@@ -44,7 +44,20 @@ const Page = () => {
     setLoading(true);
     const form = e.currentTarget;
     const formData = new FormData(form);
+
     try {
+      const expYears = parseInt(formData.get("total_experience") as string, 10);
+      const email = formData.get("email") as string;
+      if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        setError("Please enter a valid email address.");
+        setLoading(false);
+        return;
+      }
+      if (isNaN(expYears) || expYears < 0) {
+        setError("Please enter a valid number for total experience.");
+        setLoading(false);
+        return;
+      }
       const apiUrl = `${process.env.NEXT_PUBLIC_API_URL}/api/job-application`;
       const res = await fetch(apiUrl, {
         method: "POST",
