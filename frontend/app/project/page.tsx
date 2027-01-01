@@ -17,13 +17,13 @@ export const metadata: Metadata = {
     "construction company projects",
   ],
   alternates: {
-    canonical: "https://shubhconstructions.com/project",
+    canonical: "https://www.shubhconstructions.com/project",
   },
   openGraph: {
     title: "Our Projects | Shubh Construction",
     description:
       "A showcase of completed civil and industrial construction projects delivered by Shubh Construction with excellence.",
-    url: "https://shubhconstructions.com/project",
+    url: "https://www.shubhconstructions.com/project",
     siteName: "Shubh Construction",
     images: [
       {

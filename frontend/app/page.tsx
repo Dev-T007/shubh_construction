@@ -15,15 +15,15 @@ export const metadata: Metadata = {
     "construction company in India",
     "industrial contractors",
   ],
-  metadataBase: new URL("https://shubhconstructions.com"),
+  metadataBase: new URL("https://www.shubhconstructions.com"),
   alternates: {
-    canonical: "https://shubhconstructions.com",
+    canonical: "https://www.shubhconstructions.com",
   },
   openGraph: {
     title: "Shubh Construction | Civil & Industrial Experts",
     description:
       "Delivering excellence in civil and industrial construction with quality, safety, and timely delivery.",
-    url: "https://shubhconstructions.com",
+    url: "https://www.shubhconstructions.com",
     siteName: "Shubh Construction",
     images: [
       {
