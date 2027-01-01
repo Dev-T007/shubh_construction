@@ -13,7 +13,7 @@ const ContactDetails= [
   {
     icon: FiPhone,
     title: "Phone",
-    value: "+919106286479 +919879227811",
+    value: "+919601940724 +919879227811",
     link: "tel:+919601940724"
   },
   {

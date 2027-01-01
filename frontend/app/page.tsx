@@ -201,7 +201,7 @@ const page = () => {
               Why Choose Us
             </h2>
             <p className="text-gray-500 text-lg">
-              With over 15 years of experience in the construction industry, we
+              With over 10 years of experience in the construction industry, we
               have established ourselves as a trusted name in civil
               construction. Our commitment to quality, safety, and customer
               satisfaction sets us apart.
