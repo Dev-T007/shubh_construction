@@ -8,9 +8,9 @@ import {
   FaFacebookF,
   FaTwitter,
   FaLinkedinIn,
-  FaInstagram,
-  FaArrowUp,
+  
 } from "react-icons/fa";
+import { FaXTwitter } from "react-icons/fa6";
 
 const Footer = () => {
   return (
@@ -108,7 +108,7 @@ const Footer = () => {
               href="https://x.com/SHUBHCONS"
               target="_blank"
             >
-              <FaTwitter className="hover:scale-120 hover:text-red-700 cursor-pointer transition-all duration-400"></FaTwitter>
+              <FaXTwitter className="hover:scale-120 hover:text-red-700 cursor-pointer transition-all duration-400"></FaXTwitter>
             </Link>
             <Link
               rel="noopener noreferrer nofollow"
